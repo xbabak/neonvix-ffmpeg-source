@@ -1,4 +1,15 @@
-# FFmpeg Source for Neonvix IPTV Player
+# Media library source for NeonVix IPTV Player
+
+## Windows 1.1.18 and later: libmpv (LGPL)
+
+From version 1.1.18 the Windows app plays video with an unmodified LGPL build of **libmpv**
+(`libmpv-2.dll`, mpv built with `-Dgpl=false`, LGPL 2.1 or later) with **FFmpeg** linked
+into it (LGPL 3 or later). Each `libmpv-lgpl-*` release holds the exact DLL archive, the mpv
+and FFmpeg source at the commits used, the complete build recipe and the build log. NeonVix
+loads the DLL at run time and does not modify it; set `NEONVIX_LIBMPV` to the full path of
+another `libmpv-2.dll` to use your own build.
+
+## Windows up to 1.1.17: FFmpeg
 
 Neonvix IPTV Player for Windows is distributed through the
 [Microsoft Store](https://apps.microsoft.com/detail/9NMT6305CGSH). It includes an
