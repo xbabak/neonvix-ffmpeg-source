@@ -1,5 +1,14 @@
 # Media library source for NeonVix IPTV Player
 
+## Mac 1.1.21 and later: libmpv (LGPL)
+
+From version 1.1.21 the Mac app (downloaded from neonvix.com) plays video with an unmodified
+LGPL build of **libmpv** (`libmpv.2.dylib`, universal, mpv built with `-Dgpl=false`, LGPL 2.1
+or later) with **FFmpeg** (LGPL 2.1 or later) and its other libraries linked in. Each
+`libmpv-lgpl-macos-*` release holds the exact library, the source of every library in it, the
+build script and the build log. Set `NEONVIX_LIBMPV` to the full path of another
+`libmpv.2.dylib` to use your own build.
+
 ## Windows 1.1.18 and later: libmpv (LGPL)
 
 From version 1.1.18 the Windows app plays video with an unmodified LGPL build of **libmpv**
